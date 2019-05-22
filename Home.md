@@ -1,5 +1,5 @@
 Contents
 
-* 
+* [MVP list](https://github.com/patricksbrown1992/Patrick-Brown-Evernote-Fullstack/wiki/MVP-List)
 
-* 
+* [Schema](https://github.com/patricksbrown1992/Patrick-Brown-Evernote-Fullstack/wiki/Schema)
