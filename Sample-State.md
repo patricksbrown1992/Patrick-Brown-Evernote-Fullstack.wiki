@@ -1,42 +1,48 @@
+```js
 {
   entities: {
-    users: {
+    chirps: {
       1: {
         id: 1,
-        username: 'buzz_lightyear
-        notebookIds: 3
+        body: "bluebirds like blueberries",
+        authorId: 11,
       },
       2: {
         id: 2,
-        username: "woody",
-        notebookIds: [1, 2, 8],
-      }
-    },
-    notebooks: {
-      5: {
-        id: 5,
-        name: "To infinity",
-        author: "buzz_lightyear"
-      },        
-      43: {
-        id: 43,
-        username: "Thar's a snake in ma boot",
-        author: "woody"
-      }
-
-    },
-    notes: {
-      2: {
-        note_id: 2,
-        notebookId: 5,
-        title: "And Beyond!",
-        body: "There seems to be no sign of intelligent life anywhere"
+        body: "bluebirds also like blue potatoes",
+        authorId: 25,
       },
-      4: {
-        note_id: 4,
-        notebookId: 43,
-        title: "You. Are. A. Toy!",
-        body: "Reach for the sky!"
+      3: {
+        id: 3,
+        body: "bluebirds are more like fruit",
+        authorId: 11,
+      }
+    },
+    users: {
+      11: {
+        id: 11,
+        username: "blue_macaw",
+        authoredChirpIds: [1, 3],        
+      },
+      25: {
+        id: 25,
+        username: "blue_toucan",
+        authoredChirpIds: [2],
+        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      }
+    },
+    chirpLikes: {
+      10: {
+        likerId: 11,
+        chirpId: 1,
+      },
+      11: {
+        likerId: 25,
+        chirpId: 1,
+      },
+      12: {
+        likerId: 25,
+        chirpId: 3,
       },
     }
   },
@@ -44,9 +50,9 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username or password"],
-    notebook: ["Notebook name cannot be blank"],
-    notes: ["Note requires a body"]
+    login: ["Incorrect username/password combination"],
+    chirpForm: ["Chirp body cannot be blank"],
   },
-  session: { currentUserId: 1 }
+  session: { currentUserId: 25 }
 }
+```
