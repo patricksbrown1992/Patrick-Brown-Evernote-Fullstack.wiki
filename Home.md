@@ -4,4 +4,4 @@ Contents
 
 * [Schema](https://github.com/patricksbrown1992/Patrick-Brown-Evernote-Fullstack/wiki/Schema)
 
-[Sample State](https://github.com/patricksbrown1992/Patrick-Brown-Evernote-Fullstack/wiki/Sample-State)
+* [Sample State](https://github.com/patricksbrown1992/Patrick-Brown-Evernote-Fullstack/wiki/Sample-State)
