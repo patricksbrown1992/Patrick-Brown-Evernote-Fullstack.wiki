@@ -4,7 +4,7 @@
       1: {
         id: 1,
         username: 'buzz_lightyear
-        notebookIds: [3]
+        notebookIds: 3
       },
       2: {
         id: 2,
@@ -22,7 +22,7 @@
         id: 43,
         username: "Thar's a snake in ma boot",
         author: "woody"
-      },
+      }
 
     },
     notes: {
