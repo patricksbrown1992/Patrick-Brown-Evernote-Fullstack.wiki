@@ -5,3 +5,5 @@ Contents
 * [Schema](https://github.com/patricksbrown1992/Patrick-Brown-Evernote-Fullstack/wiki/Schema)
 
 * [Sample State](https://github.com/patricksbrown1992/Patrick-Brown-Evernote-Fullstack/wiki/Sample-State)
+
+* [Frontend Routes](https://github.com/patricksbrown1992/Patrick-Brown-Evernote-Fullstack/wiki/Front-end-Routes)
