@@ -18,19 +18,19 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `NotesIndex`
     + `NewNote`
 + `/notebooks`
-  * `NotebookListContainer
-    * NotebookListItem
-    * NotebookForm
+  * `NotebookListContainer`
+    * `NotebookListItem`
+    * `NotebookForm`
 
   * `notebooks/noteID/`
-    * NoteListContainer
-       *NoteListItem
-       *NoteForm
+    * `NoteListContainer`
+       * `NoteListItem`
+       * `NoteForm`
 
-    *`notebooks/noteID/tags/tagID`
-        * TagListContainer
-           * TagForm
-           * TagListItem
+    * `notebooks/noteID/tags/tagID`
+        * `TagListContainer`
+           * `TagForm`
+           * `TagListItem`
 
 
 
