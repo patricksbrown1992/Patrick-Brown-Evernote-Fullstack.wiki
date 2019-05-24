@@ -27,7 +27,9 @@ The following routes, defined in `App`, will render components between `NavBar` 
        *NoteForm
     *`notebooks/noteID/tags/tagID`
         * TagListContainer
-           * TagListForm
+           * TagForm
+           * TagListItem
+
 
 
 
