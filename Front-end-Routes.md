@@ -21,10 +21,12 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `NotebookListContainer
     * NotebookListItem
     * NotebookForm
+
   * `notebooks/noteID/`
     * NoteListContainer
        *NoteListItem
        *NoteForm
+
     *`notebooks/noteID/tags/tagID`
         * TagListContainer
            * TagForm
